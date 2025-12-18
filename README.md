@@ -51,8 +51,3 @@ streamlit run app.py
 - Pas de GPU : l'app bascule en CPU (plus lent).
 - gTTS échoue : vérifier la connexion Internet.
 - Nettoyage mémoire : bouton “Clear Memory”.
-
-## Bonnes pratiques GitHub
-- Ne pas commiter `.env`, `.venv/`, `temp/` (déjà exclus via `.gitignore`).
-- Garder `.env.example` à jour.
-- En cas de nouvelles dépendances : `pip freeze > requirements.txt`, puis tester `streamlit run app.py` avant push.
