@@ -1,0 +1,10 @@
+accelerate
+diffusers
+gtts
+Pillow
+python-dotenv
+safetensors
+sentencepiece
+streamlit
+torch
+transformers
